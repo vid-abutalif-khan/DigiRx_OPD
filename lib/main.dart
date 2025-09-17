@@ -57,7 +57,7 @@ class _WebAppViewState extends State<WebAppView> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri("https://clinic.digirx.co/sample-clinic"),
+              url: WebUri("https://clinic.digirx.co"),
             ),
             initialSettings: InAppWebViewSettings(
               javaScriptEnabled: true,
